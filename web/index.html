@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;media-src data: blob:;style-src 'unsafe-inline';script-src 'unsafe-inline';connect-src 'none';base-uri 'none';form-action 'none'">
+<title>ClipAudit — 图像、语音与字幕</title>
+<style>/* STYLE */</style>
+</head>
+<body>
+<header class="page">
+  <a class="signature" href="#overview" aria-label="ClipAudit 首页">Clip<span>Audit</span></a>
+  <span class="edition">多模态数据质检</span>
+  <nav aria-label="主导航">
+    <a href="#overview">样本与结果</a><a href="#review">复核台</a><a href="#model">模型对照</a><a href="#scale">Spark SQL</a><a href="#method">实验记录</a>
+  </nav>
+</header>
+<main class="page">
+  <section id="overview">
+    <h1 class="sr">图像、语音与字幕</h1>
+    <div id="preview"></div>
+    <div class="proofs" id="proofs" role="group" aria-label="样本缩略图"></div>
+    <article class="results layout">
+      <div class="stub">
+        <h2>清洗前后</h2>
+        <div id="tasks" class="switch"><button data-task="av" aria-pressed="true">图像与语音</button><button data-task="audio" aria-pressed="false">仅语音</button></div>
+        <div class="foldline"><select id="fold" aria-label="折次"><option value="avg">三折均值</option><option value="0">第 1 折</option><option value="1">第 2 折</option><option value="2">第 3 折</option></select><small id="tested"></small></div>
+      </div>
+      <div><div id="arms"></div><div id="takeaway"></div></div>
+    </article>
+    <article class="layout">
+      <div class="stub"><h2>样本去向</h2><small>三折累计，训练样本有重叠</small></div>
+      <div id="funnel"></div>
+    </article>
+    <article class="layout">
+      <div class="stub"><h2>类别权重</h2><small>第 1 折，按筛后频数试算</small></div>
+      <div>
+        <div id="balance"></div>
+        <div class="slider"><label for="weight">指数 <b id="alpha">0.50</b></label><input type="range" id="weight" min="0" max="100" step="5" value="50"><strong id="tailWeight"></strong><button class="link" id="weightReset">重置</button></div>
+      </div>
+    </article>
+  </section>
+  <section id="review" hidden>
+    <div class="heading"><h1>复核台</h1><span id="reviewCount"></span><button id="export" class="ink">导出 JSON ↓</button></div>
+    <div class="queueLayout">
+      <aside class="queue">
+        <select id="reviewFilter" aria-label="筛选样本"><option value="all">全部样本</option><option value="todo">待复核</option><option value="done">已复核</option><option value="false_alarm">误报</option><option value="miss">漏报</option><option value="flag">错配</option><option value="ok">正确保留</option></select>
+        <div id="caseList"></div>
+      </aside>
+      <div>
+        <div id="workbench"></div>
+        <details class="aside-note"><summary>导出后重训</summary><p>将 JSON 放入源码根目录，运行</p><pre>python -m clipaudit.feedback --labels clipaudit-reviews.json</pre><p>脚本核对样本清单，仅替换已复核的训练标签，结果保存在 results/feedback.json。</p></details>
+      </div>
+    </div>
+    <article class="layout">
+      <div class="stub"><h2>模拟抽检</h2><small>每折复核 32 条，随机对照取 20 轮均值</small></div>
+      <div id="loop"></div>
+    </article>
+  </section>
+  <section id="model" hidden>
+    <div class="heading"><h1>Qwen3-VL<span class="lighter">-2B</span></h1><span>Instruct　/　Q4_K_M　/　温度 0</span></div>
+    <article id="videoPanel">
+      <div class="bar"><h2>抽帧</h2><div class="switch" id="movieFilter"></div><div id="filmStep" class="step"></div></div>
+      <div id="videoArea"></div>
+    </article>
+    <article class="layout">
+      <div class="stub"><h2>字幕提示</h2><div class="switch"><button data-batch="replay" aria-pressed="true">原样本 100</button><button data-batch="fresh" aria-pressed="false">新样本 40</button></div></div>
+      <div><div id="wordStats"></div>
+        <div class="slider"><label for="trust">假设字幕正确率 <b id="trustVal"></b></label><input id="trust" type="range" min="0" max="100" step="1" value="70"></div>
+        <div id="trustOut"></div>
+      </div>
+    </article>
+    <article class="layout">
+      <div class="stub"><h2>单图预测</h2><div id="wordStep" class="step"></div></div>
+      <div id="wordCase"></div>
+    </article>
+    <details class="aside-note"><summary>实验分组与提示词</summary><div id="protocol"></div></details>
+  </section>
+  <section id="scale" hidden>
+    <div class="heading"><h1>元数据去重</h1><span id="workerCount"></span></div>
+    <div id="bench"></div>
+    <article class="layout capacity">
+      <div class="stub"><h2>索引容量估算</h2><small>PB 级仅作估算，未实测</small></div>
+      <div>
+        <div class="knobs">
+          <label>媒体总量 / PB<input id="pb" type="number" min=".001" max="1000" step="any" value="1"></label>
+          <label>单条媒体 / MB<input id="mb" type="number" min=".01" max="10000" step="any" value="8"></label>
+          <label>索引行 / 字节<input id="bytes" type="number" min="1" max="100000" step="1" value="512"></label>
+          <label>分区 / MiB<input id="mib" type="number" min="1" max="5000" value="256"></label>
+        </div>
+        <div id="plan" aria-live="polite"></div>
+      </div>
+    </article>
+    <details class="aside-note"><summary>计时范围与分区设计</summary><div id="flow"></div></details>
+  </section>
+  <section id="method" hidden>
+    <div class="heading"><h1>实验记录</h1><span>2026.12</span></div>
+    <div id="methods"></div>
+  </section>
+</main>
+<footer class="page"><span>ClipAudit</span><a href="#method">数据来源与许可</a></footer>
+<div id="toast" role="status" hidden></div>
+<script type="application/json" id="payload">/* DATA */</script>
+<script>/* APP */</script>
+</body>
+</html>

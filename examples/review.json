@@ -1,0 +1,7 @@
+{
+  "schema": "clipaudit.review.v1",
+  "manifest_sha256": "2fb471404460f1857492890578b2203e0d6d2443651db17c45b5e647d6400bb3",
+  "labels": {
+    "F1-0021": 3
+  }
+}

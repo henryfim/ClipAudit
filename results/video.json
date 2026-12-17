@@ -1,0 +1,3117 @@
+{
+  "model": "Qwen3-VL-2B-Instruct-Q4_K_M",
+  "summary": {
+    "mid": 49,
+    "ink": 60,
+    "mid_visible": 81,
+    "ink_visible": 100,
+    "n": 100,
+    "bytes": 980362,
+    "helped": 12,
+    "hurt": 1
+  },
+  "prompt": "图片中央只有一位手写数字。请根据图像判断它是几，只输出一个阿拉伯数字（0 到 9）。",
+  "rows": [
+    {
+      "row": 1598,
+      "recording": "0_george_1.wav",
+      "gold": 0,
+      "exposure": [
+        25,
+        13
+      ],
+      "bytes": 10650,
+      "sha256": "b60ef4a055cf1d6d05490ac78009a79ece075ebe8adcc0933fee831e79457bcb",
+      "audio_rms": 0.07076,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        63.101,
+        0.0
+      ],
+      "selected": 33,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": false
+    },
+    {
+      "row": 1615,
+      "recording": "0_jackson_3.wav",
+      "gold": 0,
+      "exposure": [
+        16,
+        27
+      ],
+      "bytes": 10673,
+      "sha256": "59304b8477c74e93bd0d10b9774502ff908bf60da8cf7f1889fafd948044e19f",
+      "audio_rms": 0.08017,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        69.532,
+        69.532,
+        18.005
+      ],
+      "selected": 24,
+      "mid": 0,
+      "mid_visible": true,
+      "ink": 0,
+      "ink_visible": true
+    },
+    {
+      "row": 1620,
+      "recording": "0_lucas_5.wav",
+      "gold": 0,
+      "exposure": [
+        19,
+        21
+      ],
+      "bytes": 11639,
+      "sha256": "a391ec1907dafc59793e195a0e0a93618039d4244255a61a15b3013f6ad46b34",
+      "audio_rms": 0.06445,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        73.809,
+        73.828,
+        0.0
+      ],
+      "selected": 33,
+      "ink": 0,
+      "ink_visible": true,
+      "mid": 0,
+      "mid_visible": true
+    },
+    {
+      "row": 1642,
+      "recording": "0_nicolas_7.wav",
+      "gold": 0,
+      "exposure": [
+        10,
+        16
+      ],
+      "bytes": 9211,
+      "sha256": "536214f394707b7b5411748071b33c8d7f0dd2d2c678443827dbff202f8ea08b",
+      "audio_rms": 0.08232,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        69.668,
+        43.621,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "mid": 0,
+      "mid_visible": true,
+      "ink": 0,
+      "ink_visible": true
+    },
+    {
+      "row": 1663,
+      "recording": "0_theo_9.wav",
+      "gold": 0,
+      "exposure": [
+        21,
+        22
+      ],
+      "bytes": 10192,
+      "sha256": "9c0247090ffa2105633e5f8efdf974eb25459b2ee0a465f1af9d8ff924eb8315",
+      "audio_rms": 0.07837,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        59.51,
+        59.579,
+        14.924
+      ],
+      "selected": 33,
+      "ink": 0,
+      "ink_visible": true,
+      "mid": 0,
+      "mid_visible": true
+    },
+    {
+      "row": 1667,
+      "recording": "0_yweweler_11.wav",
+      "gold": 0,
+      "exposure": [
+        9,
+        28
+      ],
+      "bytes": 9740,
+      "sha256": "90ecb01b420bc646174c4e50270477edf9f72b67eef43a0e09af9c6f2a65db11",
+      "audio_rms": 0.0692,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        65.522,
+        65.587,
+        65.504,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 7,
+      "mid_visible": true,
+      "ink": 7,
+      "ink_visible": true
+    },
+    {
+      "row": 1677,
+      "recording": "0_george_13.wav",
+      "gold": 0,
+      "exposure": [
+        13,
+        27
+      ],
+      "bytes": 10171,
+      "sha256": "dca0b132ec7b9724fdcf8bec240ad3d2ae452a61e1704dd2a07bbbcfc6c8e5b8",
+      "audio_rms": 0.08749,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        16.332,
+        63.767,
+        63.767,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 7,
+      "mid_visible": true
+    },
+    {
+      "row": 1687,
+      "recording": "0_jackson_15.wav",
+      "gold": 0,
+      "exposure": [
+        15,
+        25
+      ],
+      "bytes": 11091,
+      "sha256": "5313db62cee4e4d1ea5320b75ac71c5475be0944b663090d16e544f7926f4689",
+      "audio_rms": 0.10016,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        65.178,
+        65.173,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 7,
+      "mid_visible": true,
+      "ink": 7,
+      "ink_visible": true
+    },
+    {
+      "row": 1697,
+      "recording": "0_lucas_17.wav",
+      "gold": 0,
+      "exposure": [
+        27,
+        15
+      ],
+      "bytes": 11379,
+      "sha256": "8377af04b6d959cb958fe03deb7b379fefe74e3b8ed28113348e9a65acc17d5c",
+      "audio_rms": 0.05775,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        63.472,
+        0.0
+      ],
+      "selected": 33,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": false
+    },
+    {
+      "row": 1703,
+      "recording": "0_nicolas_19.wav",
+      "gold": 0,
+      "exposure": [
+        7,
+        24
+      ],
+      "bytes": 10516,
+      "sha256": "331a97c7a8e33eadbd9ae3322b1162564bc9a911337d41f640e1d8a0b948c100",
+      "audio_rms": 0.07255,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        73.096,
+        73.127,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 7,
+      "mid_visible": true,
+      "ink": 7,
+      "ink_visible": true
+    },
+    {
+      "row": 1590,
+      "recording": "1_theo_1.wav",
+      "gold": 1,
+      "exposure": [
+        17,
+        26
+      ],
+      "bytes": 7875,
+      "sha256": "ecdfe2405a659b1445fcc10ec773b429221877fa6ba3a293809c33a429862495",
+      "audio_rms": 0.05758,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        50.222,
+        50.225,
+        13.168
+      ],
+      "selected": 33,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 7,
+      "mid_visible": true
+    },
+    {
+      "row": 1599,
+      "recording": "1_yweweler_3.wav",
+      "gold": 1,
+      "exposure": [
+        27,
+        13
+      ],
+      "bytes": 8490,
+      "sha256": "502e4c8f0334818c96605a6ce163c83b45e1a76cf1fb22298e50b5f976a9c3f6",
+      "audio_rms": 0.05136,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        58.31,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 5,
+      "mid_visible": false,
+      "ink": 4,
+      "ink_visible": true
+    },
+    {
+      "row": 1613,
+      "recording": "1_george_5.wav",
+      "gold": 1,
+      "exposure": [
+        28,
+        14
+      ],
+      "bytes": 10340,
+      "sha256": "254559163614028dc89d086d7fb17b85f1aed4b7d5e163a88486dfb9ba5c39bb",
+      "audio_rms": 0.04106,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        55.416,
+        0.0
+      ],
+      "selected": 33,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": false
+    },
+    {
+      "row": 1621,
+      "recording": "1_jackson_7.wav",
+      "gold": 1,
+      "exposure": [
+        17,
+        28
+      ],
+      "bytes": 10385,
+      "sha256": "71161c4c40463c689b399eebf32ba4ea17fe70e058b1cf7fe9a16a6af9557fce",
+      "audio_rms": 0.06194,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        48.746,
+        48.747,
+        48.706
+      ],
+      "selected": 33,
+      "mid": 1,
+      "mid_visible": true,
+      "ink": 1,
+      "ink_visible": true
+    },
+    {
+      "row": 1626,
+      "recording": "1_lucas_9.wav",
+      "gold": 1,
+      "exposure": [
+        8,
+        18
+      ],
+      "bytes": 9459,
+      "sha256": "1f0f623008c46e16fce9d6b9d9dce3e852e69c56ceab3521dac02bbba956e863",
+      "audio_rms": 0.03205,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        39.197,
+        24.524,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 3,
+      "mid_visible": true
+    },
+    {
+      "row": 1631,
+      "recording": "1_nicolas_11.wav",
+      "gold": 1,
+      "exposure": [
+        23,
+        18
+      ],
+      "bytes": 9058,
+      "sha256": "162046358cc93660912e7cc0e663cbed57f78e47b98ce4d7d62d748d2d8c7b6d",
+      "audio_rms": 0.05099,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        12.813,
+        47.426,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 7,
+      "mid_visible": true,
+      "ink": 1,
+      "ink_visible": true
+    },
+    {
+      "row": 1634,
+      "recording": "1_theo_13.wav",
+      "gold": 1,
+      "exposure": [
+        9,
+        29
+      ],
+      "bytes": 9135,
+      "sha256": "a99d43b1ef89e1d36f58f71cafdd954b4897f5f0ff4c57bd560733739bbf56be",
+      "audio_rms": 0.06156,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        55.626,
+        55.633,
+        55.633,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 7,
+      "mid_visible": true
+    },
+    {
+      "row": 1640,
+      "recording": "1_yweweler_15.wav",
+      "gold": 1,
+      "exposure": [
+        13,
+        18
+      ],
+      "bytes": 9789,
+      "sha256": "609a750e0a3cc2f2af189d098f98c86225a2f389bc68916f30f1f54ebe13915a",
+      "audio_rms": 0.04332,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        13.556,
+        50.398,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 7,
+      "mid_visible": true,
+      "ink": 7,
+      "ink_visible": true
+    },
+    {
+      "row": 1648,
+      "recording": "1_george_17.wav",
+      "gold": 1,
+      "exposure": [
+        5,
+        26
+      ],
+      "bytes": 9688,
+      "sha256": "4d07e4ee70ff11ca4a9e983f3be248d093414314ff08f2ddf7d1f3fc24e07d3a",
+      "audio_rms": 0.06932,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        47.573,
+        47.573,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 1,
+      "ink_visible": true,
+      "mid": 1,
+      "mid_visible": true
+    },
+    {
+      "row": 1668,
+      "recording": "1_jackson_19.wav",
+      "gold": 1,
+      "exposure": [
+        17,
+        24
+      ],
+      "bytes": 9755,
+      "sha256": "7f798309de8859b3b0c271c53c18ffe57a61a42f5445823415e89252895b385b",
+      "audio_rms": 0.07078,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        81.581,
+        81.59,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 3,
+      "mid_visible": true,
+      "ink": 3,
+      "ink_visible": true
+    },
+    {
+      "row": 1618,
+      "recording": "2_lucas_1.wav",
+      "gold": 2,
+      "exposure": [
+        21,
+        22
+      ],
+      "bytes": 9317,
+      "sha256": "f90f910d820588105c656c6f16203568345751998f1ec103fdd6f84dd2d594e1",
+      "audio_rms": 0.05905,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        64.688,
+        64.764,
+        16.887
+      ],
+      "selected": 33,
+      "ink": 2,
+      "ink_visible": true,
+      "mid": 2,
+      "mid_visible": true
+    },
+    {
+      "row": 1625,
+      "recording": "2_nicolas_3.wav",
+      "gold": 2,
+      "exposure": [
+        13,
+        26
+      ],
+      "bytes": 8444,
+      "sha256": "c9fda5cd4d038075994a5f1696a4e55e9630719cd1a150a5ebb2049ce61daa1c",
+      "audio_rms": 0.08366,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        16.722,
+        62.844,
+        62.84,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 2,
+      "mid_visible": true,
+      "ink": 2,
+      "ink_visible": true
+    },
+    {
+      "row": 1654,
+      "recording": "2_theo_5.wav",
+      "gold": 2,
+      "exposure": [
+        6,
+        27
+      ],
+      "bytes": 7965,
+      "sha256": "6727d9a40afa302e4a78f9c9d1c319015564c8dddd33d5b2bc7b9b0716e2fc9b",
+      "audio_rms": 0.03973,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        71.143,
+        71.141,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "ink": 2,
+      "ink_visible": true,
+      "mid": 2,
+      "mid_visible": true
+    },
+    {
+      "row": 1655,
+      "recording": "2_yweweler_7.wav",
+      "gold": 2,
+      "exposure": [
+        5,
+        25
+      ],
+      "bytes": 8446,
+      "sha256": "94868b256517b2d455ef1b425a812ca567b5337eddf4ed1233392ae5550a20f4",
+      "audio_rms": 0.03947,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        71.786,
+        71.8,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 2,
+      "mid_visible": true,
+      "ink": 2,
+      "ink_visible": true
+    },
+    {
+      "row": 1669,
+      "recording": "2_george_9.wav",
+      "gold": 2,
+      "exposure": [
+        23,
+        15
+      ],
+      "bytes": 9249,
+      "sha256": "95c5188c24ab44c302d65a8fd7a236d2fa2d49e4a9274fa2978afadf741ace8d",
+      "audio_rms": 0.07439,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        15.288,
+        58.634,
+        0.0
+      ],
+      "selected": 33,
+      "ink": 2,
+      "ink_visible": true,
+      "mid": 2,
+      "mid_visible": true
+    },
+    {
+      "row": 1679,
+      "recording": "2_jackson_11.wav",
+      "gold": 2,
+      "exposure": [
+        6,
+        22
+      ],
+      "bytes": 10187,
+      "sha256": "97bd5bca1fc99e845d043670a69a19b655c6087498fbe3a714314e44fa9f9157",
+      "audio_rms": 0.09419,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        61.382,
+        61.387,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 2,
+      "mid_visible": true,
+      "ink": 2,
+      "ink_visible": true
+    },
+    {
+      "row": 1689,
+      "recording": "2_lucas_13.wav",
+      "gold": 2,
+      "exposure": [
+        11,
+        26
+      ],
+      "bytes": 9721,
+      "sha256": "d271e6afa7ebf743112d847c22c5c6ea80c1c2f2ec78af27d655404a81f4d65c",
+      "audio_rms": 0.05414,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        61.356,
+        61.395,
+        61.403,
+        0.0
+      ],
+      "selected": 33,
+      "ink": 2,
+      "ink_visible": true,
+      "mid": 2,
+      "mid_visible": true
+    },
+    {
+      "row": 1717,
+      "recording": "2_nicolas_15.wav",
+      "gold": 2,
+      "exposure": [
+        19,
+        23
+      ],
+      "bytes": 9118,
+      "sha256": "396a14796b72b1c72bdcc3a7015abae0dcec6876709783b3e835718895df27ba",
+      "audio_rms": 0.07243,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        53.032,
+        53.063,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 1,
+      "mid_visible": true,
+      "ink": 1,
+      "ink_visible": true
+    },
+    {
+      "row": 1718,
+      "recording": "2_theo_17.wav",
+      "gold": 2,
+      "exposure": [
+        21,
+        19
+      ],
+      "bytes": 9295,
+      "sha256": "2cfbb661a8411b989858eb794c10380ab6f37fa512b396c4e9cdecde4469f8c5",
+      "audio_rms": 0.06297,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        71.208,
+        71.272,
+        0.0
+      ],
+      "selected": 33,
+      "ink": 2,
+      "ink_visible": true,
+      "mid": 2,
+      "mid_visible": true
+    },
+    {
+      "row": 1721,
+      "recording": "2_yweweler_19.wav",
+      "gold": 2,
+      "exposure": [
+        0,
+        23
+      ],
+      "bytes": 8544,
+      "sha256": "f3547280f217a3ff3d2e9f9f1f2a9eee9894061380fa14c9987e242382f330fd",
+      "audio_rms": 0.04919,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        57.466,
+        57.518,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "mid": 5,
+      "mid_visible": false,
+      "ink": 2,
+      "ink_visible": true
+    },
+    {
+      "row": 1588,
+      "recording": "3_george_1.wav",
+      "gold": 3,
+      "exposure": [
+        30,
+        17
+      ],
+      "bytes": 10731,
+      "sha256": "5f36052ea49563f68f7344e5d0964f8ae566952ff6209da3d195274f66ab58c2",
+      "audio_rms": 0.06358,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        64.699,
+        64.726
+      ],
+      "selected": 42,
+      "ink": 3,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": false
+    },
+    {
+      "row": 1602,
+      "recording": "3_jackson_3.wav",
+      "gold": 3,
+      "exposure": [
+        25,
+        21
+      ],
+      "bytes": 10297,
+      "sha256": "e776534e1bec818edadd15218a8166a847504d16a2caba0e1bd58e65095ab21f",
+      "audio_rms": 0.07133,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        65.997,
+        66.004
+      ],
+      "selected": 42,
+      "mid": 5,
+      "mid_visible": false,
+      "ink": 3,
+      "ink_visible": true
+    },
+    {
+      "row": 1603,
+      "recording": "3_lucas_5.wav",
+      "gold": 3,
+      "exposure": [
+        0,
+        26
+      ],
+      "bytes": 10500,
+      "sha256": "b067e8125e80eca5257d43125a8cfeb8bbac7a4ec38b0c892c58f4c79f837009",
+      "audio_rms": 0.05742,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        53.632,
+        53.64,
+        33.584,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 3,
+      "mid_visible": true
+    },
+    {
+      "row": 1605,
+      "recording": "3_nicolas_7.wav",
+      "gold": 3,
+      "exposure": [
+        8,
+        20
+      ],
+      "bytes": 10860,
+      "sha256": "05f187bbb2451ddf7ed1970360b95ce78a30af19b9a5c323b3324f7a6bf747e1",
+      "audio_rms": 0.08207,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        58.011,
+        58.031,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 3,
+      "mid_visible": true,
+      "ink": 3,
+      "ink_visible": true
+    },
+    {
+      "row": 1606,
+      "recording": "3_theo_9.wav",
+      "gold": 3,
+      "exposure": [
+        11,
+        18
+      ],
+      "bytes": 8909,
+      "sha256": "e15ee709f2cb13311a7fb44e7e2a693f04e8b8037bd8331dd1b19463297bc37a",
+      "audio_rms": 0.05771,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        60.973,
+        61.019,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 3,
+      "ink_visible": true,
+      "mid": 3,
+      "mid_visible": true
+    },
+    {
+      "row": 1624,
+      "recording": "3_yweweler_11.wav",
+      "gold": 3,
+      "exposure": [
+        13,
+        19
+      ],
+      "bytes": 9990,
+      "sha256": "75d7f7fb2f8ea7d8f6d034f09589229ec34f81b4b53da5ac4b1d2ab28ec02b6c",
+      "audio_rms": 0.05399,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        19.132,
+        71.012,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 3,
+      "mid_visible": true,
+      "ink": 3,
+      "ink_visible": true
+    },
+    {
+      "row": 1630,
+      "recording": "3_george_13.wav",
+      "gold": 3,
+      "exposure": [
+        10,
+        23
+      ],
+      "bytes": 9077,
+      "sha256": "e1f683221d57a84c3d0de0c7c8e94b3e26d800a287239d4874f6618cc936bbfd",
+      "audio_rms": 0.05997,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        59.313,
+        59.315,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 3,
+      "ink_visible": true,
+      "mid": 3,
+      "mid_visible": true
+    },
+    {
+      "row": 1632,
+      "recording": "3_jackson_15.wav",
+      "gold": 3,
+      "exposure": [
+        20,
+        23
+      ],
+      "bytes": 10262,
+      "sha256": "a1b8845790592a67f47e193b2f4e88dcba8af8fb663abea0c139a3fc650d50d1",
+      "audio_rms": 0.08506,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        72.707,
+        72.72,
+        19.349
+      ],
+      "selected": 33,
+      "mid": 7,
+      "mid_visible": true,
+      "ink": 7,
+      "ink_visible": true
+    },
+    {
+      "row": 1639,
+      "recording": "3_lucas_17.wav",
+      "gold": 3,
+      "exposure": [
+        11,
+        22
+      ],
+      "bytes": 10798,
+      "sha256": "5ed3db20999f8f20ec3306a6635197917ee675c1cf8b459b8b5d65ed65efd0e0",
+      "audio_rms": 0.05555,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        66.34,
+        66.373,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 3,
+      "ink_visible": true,
+      "mid": 3,
+      "mid_visible": true
+    },
+    {
+      "row": 1644,
+      "recording": "3_nicolas_19.wav",
+      "gold": 3,
+      "exposure": [
+        15,
+        27
+      ],
+      "bytes": 7510,
+      "sha256": "909945f0a074f27a2a9c729515fcf3d4e62051ead7a28ce9a0fe63306da9099d",
+      "audio_rms": 0.063,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        56.982,
+        56.987,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 3,
+      "mid_visible": true,
+      "ink": 3,
+      "ink_visible": true
+    },
+    {
+      "row": 1611,
+      "recording": "4_theo_1.wav",
+      "gold": 4,
+      "exposure": [
+        22,
+        20
+      ],
+      "bytes": 8432,
+      "sha256": "a4e60a5a984a5d0b3b1d5a46cbfe10e4505acfaeb90d44110bd5fe92548fe041",
+      "audio_rms": 0.06808,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        32.176,
+        51.288,
+        0.0
+      ],
+      "selected": 33,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 7,
+      "mid_visible": true
+    },
+    {
+      "row": 1628,
+      "recording": "4_yweweler_3.wav",
+      "gold": 4,
+      "exposure": [
+        23,
+        25
+      ],
+      "bytes": 8218,
+      "sha256": "d76135f66316cfff30dcfbaca87d1ad57ff8b09f2b2aa2fbc079336b2e5a56f2",
+      "audio_rms": 0.03876,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        13.594,
+        52.209,
+        52.199
+      ],
+      "selected": 33,
+      "mid": 7,
+      "mid_visible": true,
+      "ink": 7,
+      "ink_visible": true
+    },
+    {
+      "row": 1638,
+      "recording": "4_george_5.wav",
+      "gold": 4,
+      "exposure": [
+        19,
+        26
+      ],
+      "bytes": 9997,
+      "sha256": "36a450f97416af07128902d91fffed49787d5afbac38c265be39d14f62320457",
+      "audio_rms": 0.07863,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        65.657,
+        65.694,
+        65.581
+      ],
+      "selected": 33,
+      "ink": 4,
+      "ink_visible": true,
+      "mid": 4,
+      "mid_visible": true
+    },
+    {
+      "row": 1641,
+      "recording": "4_jackson_7.wav",
+      "gold": 4,
+      "exposure": [
+        9,
+        24
+      ],
+      "bytes": 9382,
+      "sha256": "4fe72b32c3b152b369a259b4bc93c03132f313b5ad0dba13f8c779953dbbcf3b",
+      "audio_rms": 0.0663,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        69.725,
+        69.76,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 7,
+      "mid_visible": true,
+      "ink": 7,
+      "ink_visible": true
+    },
+    {
+      "row": 1651,
+      "recording": "4_lucas_9.wav",
+      "gold": 4,
+      "exposure": [
+        16,
+        19
+      ],
+      "bytes": 10419,
+      "sha256": "fe948f32244222162fd9350a399ad659c517ddd1af53234f36da87dd9c8bbb92",
+      "audio_rms": 0.05713,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        64.662,
+        40.568,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 4,
+      "ink_visible": true,
+      "mid": 4,
+      "mid_visible": true
+    },
+    {
+      "row": 1652,
+      "recording": "4_nicolas_11.wav",
+      "gold": 4,
+      "exposure": [
+        17,
+        21
+      ],
+      "bytes": 8684,
+      "sha256": "192255062030e66dbc11be6ffd2dee0901327d2a3d547084e9535380e08eb084",
+      "audio_rms": 0.05695,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        67.238,
+        67.244,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 4,
+      "mid_visible": true,
+      "ink": 4,
+      "ink_visible": true
+    },
+    {
+      "row": 1660,
+      "recording": "4_theo_13.wav",
+      "gold": 4,
+      "exposure": [
+        12,
+        14
+      ],
+      "bytes": 8852,
+      "sha256": "4eedb137ed532f259ad10272c7dfd6db245aa2b29001e3f9449dbea377c17b43",
+      "audio_rms": 0.06569,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        34.357,
+        34.275,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "ink": 4,
+      "ink_visible": true,
+      "mid": 4,
+      "mid_visible": true
+    },
+    {
+      "row": 1661,
+      "recording": "4_yweweler_15.wav",
+      "gold": 4,
+      "exposure": [
+        1,
+        26
+      ],
+      "bytes": 9088,
+      "sha256": "e258cd3780be77e4a8e1b4d650a3ae3258dd6d26d8ff31ead0da6541ec7008ee",
+      "audio_rms": 0.05188,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        57.787,
+        57.83,
+        57.706,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "mid": 4,
+      "mid_visible": true,
+      "ink": 4,
+      "ink_visible": true
+    },
+    {
+      "row": 1671,
+      "recording": "4_george_17.wav",
+      "gold": 4,
+      "exposure": [
+        26,
+        22
+      ],
+      "bytes": 10461,
+      "sha256": "aa0034814be22891a69e566c2cdb2eb78351730b7292fcc963589601e65cad07",
+      "audio_rms": 0.09432,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        55.478,
+        55.485
+      ],
+      "selected": 42,
+      "ink": 4,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": false
+    },
+    {
+      "row": 1681,
+      "recording": "4_jackson_19.wav",
+      "gold": 4,
+      "exposure": [
+        16,
+        22
+      ],
+      "bytes": 9063,
+      "sha256": "4b29c0afed2801568c43b8ed71a957aa378323ee348e8bb0be0f9beca91db3df",
+      "audio_rms": 0.07003,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        52.627,
+        52.633,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 4,
+      "mid_visible": true,
+      "ink": 4,
+      "ink_visible": true
+    },
+    {
+      "row": 1576,
+      "recording": "5_lucas_1.wav",
+      "gold": 5,
+      "exposure": [
+        10,
+        22
+      ],
+      "bytes": 13784,
+      "sha256": "70cd8a85af5ef4e09aacd13b6a11e832d41f05233cb4ff14753a634cc986c8f6",
+      "audio_rms": 0.03743,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        65.91,
+        65.976,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 7,
+      "mid_visible": true
+    },
+    {
+      "row": 1578,
+      "recording": "5_nicolas_3.wav",
+      "gold": 5,
+      "exposure": [
+        21,
+        24
+      ],
+      "bytes": 9706,
+      "sha256": "19603976b93d707d9eaebfec6b576002ed7349ebfeb0246a945cc2611f5757e7",
+      "audio_rms": 0.05321,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        54.963,
+        55.02,
+        54.944
+      ],
+      "selected": 33,
+      "mid": 5,
+      "mid_visible": true,
+      "ink": 5,
+      "ink_visible": true
+    },
+    {
+      "row": 1589,
+      "recording": "5_theo_5.wav",
+      "gold": 5,
+      "exposure": [
+        5,
+        21
+      ],
+      "bytes": 9120,
+      "sha256": "12d2e3a4db4dea484d6df6de1b46f25db213d8f6be54a359782767fd89df791a",
+      "audio_rms": 0.04633,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        58.383,
+        36.68,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "ink": 5,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": true
+    },
+    {
+      "row": 1614,
+      "recording": "5_yweweler_7.wav",
+      "gold": 5,
+      "exposure": [
+        3,
+        26
+      ],
+      "bytes": 10332,
+      "sha256": "55bb2b692a22d41f877b6e6faef398f7a9c6de702a50e221644eb8d8ed05e3d5",
+      "audio_rms": 0.04181,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        38.38,
+        60.932,
+        60.936,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 5,
+      "mid_visible": true,
+      "ink": 5,
+      "ink_visible": true
+    },
+    {
+      "row": 1617,
+      "recording": "5_george_9.wav",
+      "gold": 5,
+      "exposure": [
+        5,
+        29
+      ],
+      "bytes": 9770,
+      "sha256": "9b3c63dc109164f3ea869a675ddc3230a4fb2daf463b2077439ba460d98d302b",
+      "audio_rms": 0.0546,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        61.799,
+        61.806,
+        16.299,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 5,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": true
+    },
+    {
+      "row": 1643,
+      "recording": "5_jackson_11.wav",
+      "gold": 5,
+      "exposure": [
+        1,
+        22
+      ],
+      "bytes": 8710,
+      "sha256": "739e6e4c24509d2a88f536420be469ec7fc0539dd31d53064649ffff5ca50707",
+      "audio_rms": 0.05423,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        61.055,
+        61.049,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": 5,
+      "mid": 5,
+      "mid_visible": false,
+      "ink": 5,
+      "ink_visible": true
+    },
+    {
+      "row": 1650,
+      "recording": "5_lucas_13.wav",
+      "gold": 5,
+      "exposure": [
+        19,
+        20
+      ],
+      "bytes": 11513,
+      "sha256": "47117b2138870c87e9937a824c914601cca25050eee113d6664ba36789acbd90",
+      "audio_rms": 0.04295,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        53.596,
+        53.641,
+        0.0
+      ],
+      "selected": 33,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 7,
+      "mid_visible": true
+    },
+    {
+      "row": 1656,
+      "recording": "5_nicolas_15.wav",
+      "gold": 5,
+      "exposure": [
+        14,
+        26
+      ],
+      "bytes": 9981,
+      "sha256": "c90e06d2336c24debe1703105fd2149a24436fc299da459d8e38841fe02076e4",
+      "audio_rms": 0.0542,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        50.37,
+        50.378,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 5,
+      "mid_visible": true,
+      "ink": 5,
+      "ink_visible": true
+    },
+    {
+      "row": 1659,
+      "recording": "5_theo_17.wav",
+      "gold": 5,
+      "exposure": [
+        3,
+        25
+      ],
+      "bytes": 10069,
+      "sha256": "90b5f9c78ca0708a10765ddde0f15c40bc16e903e2cf29e4c3856f9c03fd7d9d",
+      "audio_rms": 0.0833,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        40.052,
+        63.466,
+        63.461,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "ink": 5,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": true
+    },
+    {
+      "row": 1672,
+      "recording": "5_yweweler_19.wav",
+      "gold": 5,
+      "exposure": [
+        15,
+        24
+      ],
+      "bytes": 9751,
+      "sha256": "b39261574b792a533bafb006b71a6585a9fe3db5e162aa2cb6afe97c65d28ba8",
+      "audio_rms": 0.03794,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        61.177,
+        61.188,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 5,
+      "mid_visible": true,
+      "ink": 5,
+      "ink_visible": true
+    },
+    {
+      "row": 1608,
+      "recording": "6_george_1.wav",
+      "gold": 6,
+      "exposure": [
+        1,
+        19
+      ],
+      "bytes": 10315,
+      "sha256": "88a6c1f1a4c23e9a3139cae375622196ad1f17648c0567f59a54da50b888eb1e",
+      "audio_rms": 0.06263,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        68.718,
+        68.724,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "ink": 6,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": false
+    },
+    {
+      "row": 1609,
+      "recording": "6_jackson_3.wav",
+      "gold": 6,
+      "exposure": [
+        15,
+        25
+      ],
+      "bytes": 12617,
+      "sha256": "d0ebf30a4363b23e1f730e0c3cab330d9e621f01e24536d963290bc49b324d60",
+      "audio_rms": 0.05744,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        60.685,
+        60.686,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 6,
+      "mid_visible": true,
+      "ink": 6,
+      "ink_visible": true
+    },
+    {
+      "row": 1610,
+      "recording": "6_lucas_5.wav",
+      "gold": 6,
+      "exposure": [
+        16,
+        27
+      ],
+      "bytes": 10817,
+      "sha256": "f5aaca2a4dceacaf03f8c6bc585b024175e5a1f7feb7500e54087c9351f55385",
+      "audio_rms": 0.03728,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        65.392,
+        65.402,
+        16.996
+      ],
+      "selected": 33,
+      "ink": 6,
+      "ink_visible": true,
+      "mid": 6,
+      "mid_visible": true
+    },
+    {
+      "row": 1623,
+      "recording": "6_nicolas_7.wav",
+      "gold": 6,
+      "exposure": [
+        8,
+        28
+      ],
+      "bytes": 7950,
+      "sha256": "2baf5fbcf23a234cd82d9a12e3b092cd78b408ec14b3dadd10464fd8d479d90e",
+      "audio_rms": 0.04314,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        68.018,
+        68.01,
+        67.921,
+        0.0
+      ],
+      "selected": 14,
+      "mid": 6,
+      "mid_visible": true,
+      "ink": 6,
+      "ink_visible": true
+    },
+    {
+      "row": 1629,
+      "recording": "6_theo_9.wav",
+      "gold": 6,
+      "exposure": [
+        24,
+        18
+      ],
+      "bytes": 11394,
+      "sha256": "e66f2521e300272a8a5ad19dd489c1ddbe11c3b25e3fbea7035818073cd7a128",
+      "audio_rms": 0.05787,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        56.336,
+        0.0
+      ],
+      "selected": 33,
+      "ink": 6,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": false
+    },
+    {
+      "row": 1636,
+      "recording": "6_yweweler_11.wav",
+      "gold": 6,
+      "exposure": [
+        8,
+        29
+      ],
+      "bytes": 9035,
+      "sha256": "d4a9ab54ecf9df8dcdd3ae163e7be2384a344c0ddfe17ced6fee638325d2cfce",
+      "audio_rms": 0.05077,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        56.679,
+        56.681,
+        56.683,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 6,
+      "mid_visible": true,
+      "ink": 6,
+      "ink_visible": true
+    },
+    {
+      "row": 1645,
+      "recording": "6_george_13.wav",
+      "gold": 6,
+      "exposure": [
+        24,
+        19
+      ],
+      "bytes": 10047,
+      "sha256": "6e2af3ff70a70bd588ed640995eab835642b1818242a711a8bb4d6d1a27215ec",
+      "audio_rms": 0.06099,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        52.762,
+        13.575
+      ],
+      "selected": 33,
+      "ink": 6,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": false
+    },
+    {
+      "row": 1647,
+      "recording": "6_jackson_15.wav",
+      "gold": 6,
+      "exposure": [
+        19,
+        18
+      ],
+      "bytes": 11558,
+      "sha256": "8402397cd0f5f65959b3f1c747b31a03a299fa0110809556ee5b7798a17598b8",
+      "audio_rms": 0.04859,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        71.743,
+        71.786,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 7,
+      "mid_visible": true,
+      "ink": 7,
+      "ink_visible": true
+    },
+    {
+      "row": 1673,
+      "recording": "6_lucas_17.wav",
+      "gold": 6,
+      "exposure": [
+        19,
+        22
+      ],
+      "bytes": 10981,
+      "sha256": "4d0e53b1feb1b43a0b2d02126185c58ad8b1ddb3af5be79f1414987ebc2e654b",
+      "audio_rms": 0.03537,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        63.141,
+        63.143,
+        0.0
+      ],
+      "selected": 33,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 7,
+      "mid_visible": true
+    },
+    {
+      "row": 1683,
+      "recording": "6_nicolas_19.wav",
+      "gold": 6,
+      "exposure": [
+        6,
+        19
+      ],
+      "bytes": 8721,
+      "sha256": "391d04d0d1051afa78ded5a46c155d015af54ebf0329769b86885044f945f156",
+      "audio_rms": 0.04162,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        65.045,
+        16.814,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "mid": 6,
+      "mid_visible": true,
+      "ink": 6,
+      "ink_visible": true
+    },
+    {
+      "row": 1622,
+      "recording": "7_theo_1.wav",
+      "gold": 7,
+      "exposure": [
+        0,
+        27
+      ],
+      "bytes": 9305,
+      "sha256": "cd58e8b80af026efdc0984d93b7c8d8d0fc4e22a4e676bff8011737841219b76",
+      "audio_rms": 0.04662,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        64.735,
+        64.753,
+        64.727,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "ink": 2,
+      "ink_visible": true,
+      "mid": 2,
+      "mid_visible": true
+    },
+    {
+      "row": 1627,
+      "recording": "7_yweweler_3.wav",
+      "gold": 7,
+      "exposure": [
+        16,
+        24
+      ],
+      "bytes": 9834,
+      "sha256": "86bacfb88992a59f73df816fddcbbb246bb37961f7294f6934ff0736db3619b2",
+      "audio_rms": 0.03711,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        65.525,
+        65.533,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 2,
+      "mid_visible": true,
+      "ink": 2,
+      "ink_visible": true
+    },
+    {
+      "row": 1635,
+      "recording": "7_george_5.wav",
+      "gold": 7,
+      "exposure": [
+        18,
+        24
+      ],
+      "bytes": 10983,
+      "sha256": "e3a3dd0d5ebde3b9ea3c8b6b164bf3fed8f7cff6194d7d6d19009e8228e44dce",
+      "audio_rms": 0.06151,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        70.115,
+        70.114,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 7,
+      "mid_visible": true
+    },
+    {
+      "row": 1649,
+      "recording": "7_jackson_7.wav",
+      "gold": 7,
+      "exposure": [
+        14,
+        16
+      ],
+      "bytes": 10130,
+      "sha256": "29866b0609b64a61e4670650dfcf012d0ae88bb796313ca34f020ac0ed4c1684",
+      "audio_rms": 0.05522,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        69.209,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 3,
+      "mid_visible": true,
+      "ink": 3,
+      "ink_visible": true
+    },
+    {
+      "row": 1653,
+      "recording": "7_lucas_9.wav",
+      "gold": 7,
+      "exposure": [
+        17,
+        25
+      ],
+      "bytes": 10272,
+      "sha256": "f143094941de6064237d1d5262541befd1383b070d9e859f2b5ec7d5d3d259ef",
+      "audio_rms": 0.04032,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        69.962,
+        69.964,
+        0.0
+      ],
+      "selected": 33,
+      "ink": 2,
+      "ink_visible": true,
+      "mid": 2,
+      "mid_visible": true
+    },
+    {
+      "row": 1657,
+      "recording": "7_nicolas_11.wav",
+      "gold": 7,
+      "exposure": [
+        20,
+        26
+      ],
+      "bytes": 9868,
+      "sha256": "9c5e3cc8bb32cc0c0ce36efde32b7406b57b2934f695e04ba406a236b5ea9546",
+      "audio_rms": 0.04646,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        71.733,
+        71.762,
+        71.768
+      ],
+      "selected": 42,
+      "mid": 2,
+      "mid_visible": true,
+      "ink": 2,
+      "ink_visible": true
+    },
+    {
+      "row": 1674,
+      "recording": "7_theo_13.wav",
+      "gold": 7,
+      "exposure": [
+        8,
+        28
+      ],
+      "bytes": 9463,
+      "sha256": "d42fc9a1b2348bbc1b0d83030c29827ff74d5da37baa2a37436883c6ecb98c4e",
+      "audio_rms": 0.05153,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        69.559,
+        69.565,
+        69.519,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 7,
+      "mid_visible": true
+    },
+    {
+      "row": 1684,
+      "recording": "7_yweweler_15.wav",
+      "gold": 7,
+      "exposure": [
+        33,
+        15
+      ],
+      "bytes": 8276,
+      "sha256": "67dabd1b558ae4283a39161b7baefac2c171a286edf33b861e217e4bc58719cf",
+      "audio_rms": 0.03371,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        71.581
+      ],
+      "selected": 42,
+      "mid": 5,
+      "mid_visible": false,
+      "ink": 7,
+      "ink_visible": true
+    },
+    {
+      "row": 1694,
+      "recording": "7_george_17.wav",
+      "gold": 7,
+      "exposure": [
+        17,
+        26
+      ],
+      "bytes": 11520,
+      "sha256": "0ecc554d8f0c378d7806b709e812cb9f38af1aeb066c2e38743a29413c8f397f",
+      "audio_rms": 0.06471,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        68.131,
+        68.168,
+        18.059
+      ],
+      "selected": 33,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 7,
+      "mid_visible": true
+    },
+    {
+      "row": 1710,
+      "recording": "7_jackson_19.wav",
+      "gold": 7,
+      "exposure": [
+        13,
+        26
+      ],
+      "bytes": 10045,
+      "sha256": "0673dd310ad373e430eea03879ec2db7e815ec369b34579b11645dd128734aa6",
+      "audio_rms": 0.05373,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        18.493,
+        69.67,
+        69.677,
+        0.0
+      ],
+      "selected": 33,
+      "mid": 7,
+      "mid_visible": true,
+      "ink": 7,
+      "ink_visible": true
+    },
+    {
+      "row": 1666,
+      "recording": "8_lucas_1.wav",
+      "gold": 8,
+      "exposure": [
+        8,
+        24
+      ],
+      "bytes": 8789,
+      "sha256": "ac3526ed08eab92e62e5d9db276b7f53842c8f82e372dff8060c6bc58793a10b",
+      "audio_rms": 0.03525,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        57.071,
+        57.074,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 7,
+      "ink_visible": true,
+      "mid": 7,
+      "mid_visible": true
+    },
+    {
+      "row": 1675,
+      "recording": "8_nicolas_3.wav",
+      "gold": 8,
+      "exposure": [
+        7,
+        18
+      ],
+      "bytes": 8928,
+      "sha256": "69d7f7431009778cf786744c9cec8083d7fd178b0429a60a4c3ba64c1859532b",
+      "audio_rms": 0.05624,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        66.118,
+        16.888,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "mid": 8,
+      "mid_visible": true,
+      "ink": 8,
+      "ink_visible": true
+    },
+    {
+      "row": 1685,
+      "recording": "8_theo_5.wav",
+      "gold": 8,
+      "exposure": [
+        8,
+        27
+      ],
+      "bytes": 9299,
+      "sha256": "43541069fbeb1e6b5e5cfbf2d88509482e9cd5f0946d5fc88ced2dc445b9fac8",
+      "audio_rms": 0.04637,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        68.687,
+        68.679,
+        43.114,
+        0.0
+      ],
+      "selected": 14,
+      "ink": 6,
+      "ink_visible": true,
+      "mid": 6,
+      "mid_visible": true
+    },
+    {
+      "row": 1695,
+      "recording": "8_yweweler_7.wav",
+      "gold": 8,
+      "exposure": [
+        16,
+        27
+      ],
+      "bytes": 8786,
+      "sha256": "93e55da94373cbdb0bdd00f7bfbec13d7d78440fb85f12c4bdde72c17483ee33",
+      "audio_rms": 0.03246,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        76.452,
+        76.455,
+        20.095
+      ],
+      "selected": 33,
+      "mid": 8,
+      "mid_visible": true,
+      "ink": 8,
+      "ink_visible": true
+    },
+    {
+      "row": 1705,
+      "recording": "8_george_9.wav",
+      "gold": 8,
+      "exposure": [
+        19,
+        27
+      ],
+      "bytes": 10363,
+      "sha256": "eec7af14e2757d1e58a798862958ca743d73ee6b2dfdaed5111126173432301d",
+      "audio_rms": 0.06901,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        76.235,
+        76.266,
+        76.118
+      ],
+      "selected": 33,
+      "ink": 6,
+      "ink_visible": true,
+      "mid": 6,
+      "mid_visible": true
+    },
+    {
+      "row": 1707,
+      "recording": "8_jackson_11.wav",
+      "gold": 8,
+      "exposure": [
+        8,
+        13
+      ],
+      "bytes": 10266,
+      "sha256": "9ece7e6722faa21aac6d65f8d5a5fe4d0a2d96c5ce195d2f42485f3f327b6b16",
+      "audio_rms": 0.05297,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        62.932,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "mid": 5,
+      "mid_visible": false,
+      "ink": 8,
+      "ink_visible": true
+    },
+    {
+      "row": 1720,
+      "recording": "8_lucas_13.wav",
+      "gold": 8,
+      "exposure": [
+        4,
+        14
+      ],
+      "bytes": 10285,
+      "sha256": "b42aa3b0251ce60b93b44ec90660ee57e9fabaedb9be12c29fc58891674444ab",
+      "audio_rms": 0.03008,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        15.68,
+        61.69,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "ink": 8,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": false
+    },
+    {
+      "row": 1743,
+      "recording": "8_nicolas_15.wav",
+      "gold": 8,
+      "exposure": [
+        0,
+        24
+      ],
+      "bytes": 9516,
+      "sha256": "f6ee0989531a8660a05a593368c7e4116d6203d2e3faca826137e3ce7ae70bc3",
+      "audio_rms": 0.04545,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        70.697,
+        70.724,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "mid": 3,
+      "mid_visible": false,
+      "ink": 7,
+      "ink_visible": true
+    },
+    {
+      "row": 1763,
+      "recording": "8_theo_17.wav",
+      "gold": 8,
+      "exposure": [
+        8,
+        26
+      ],
+      "bytes": 9530,
+      "sha256": "fa97c6dfaceca32b671d9e9f5993bc0b8177de21a2e02e97c9b5bb50741128a3",
+      "audio_rms": 0.05055,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        71.067,
+        71.065,
+        18.521,
+        0.0
+      ],
+      "selected": 14,
+      "ink": 3,
+      "ink_visible": true,
+      "mid": 3,
+      "mid_visible": true
+    },
+    {
+      "row": 1781,
+      "recording": "8_yweweler_19.wav",
+      "gold": 8,
+      "exposure": [
+        20,
+        13
+      ],
+      "bytes": 8211,
+      "sha256": "32d0452161154d52d3566a55749ff749cb25fff4adc89c64eed2025df94d1f08",
+      "audio_rms": 0.02825,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        77.83,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 8,
+      "mid_visible": true,
+      "ink": 8,
+      "ink_visible": true
+    },
+    {
+      "row": 1612,
+      "recording": "9_george_1.wav",
+      "gold": 9,
+      "exposure": [
+        2,
+        16
+      ],
+      "bytes": 10269,
+      "sha256": "aee11b0c96346fcdb9c2104ed31182ff7c083d4dd05ae49ebaaad6ee0d9f89e2",
+      "audio_rms": 0.04361,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        52.75,
+        52.84,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "ink": 9,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": false
+    },
+    {
+      "row": 1616,
+      "recording": "9_jackson_3.wav",
+      "gold": 9,
+      "exposure": [
+        2,
+        26
+      ],
+      "bytes": 9937,
+      "sha256": "8bcd0bcb1e1cff0f7e2656d1d9a595f1de4af45eab28f3fb37e3c9b9e6f9dba8",
+      "audio_rms": 0.06758,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        56.695,
+        56.775,
+        56.786,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 5,
+      "mid_visible": true,
+      "ink": 5,
+      "ink_visible": true
+    },
+    {
+      "row": 1633,
+      "recording": "9_lucas_5.wav",
+      "gold": 9,
+      "exposure": [
+        7,
+        23
+      ],
+      "bytes": 10435,
+      "sha256": "8b7b7ccfd1994268cf0f1e52ca3f66b716ecc282ab30731643d1248dcc64c4e7",
+      "audio_rms": 0.04612,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        63.988,
+        63.988,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "ink": 5,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": true
+    },
+    {
+      "row": 1646,
+      "recording": "9_nicolas_7.wav",
+      "gold": 9,
+      "exposure": [
+        6,
+        18
+      ],
+      "bytes": 9207,
+      "sha256": "25a53c77a7ff8f72589c0b9475fc1748f2cb2b9049059c85d1a903b7ecadeb4a",
+      "audio_rms": 0.05588,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        62.701,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "mid": 5,
+      "mid_visible": false,
+      "ink": 5,
+      "ink_visible": true
+    },
+    {
+      "row": 1658,
+      "recording": "9_theo_9.wav",
+      "gold": 9,
+      "exposure": [
+        29,
+        13
+      ],
+      "bytes": 10253,
+      "sha256": "ddf0b43a2c22925caeb752d6f3a8de3bf87bb1cf87da8ee8e3e992d36dfb92f3",
+      "audio_rms": 0.07204,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        72.31,
+        0.0
+      ],
+      "selected": 33,
+      "ink": 5,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": false
+    },
+    {
+      "row": 1662,
+      "recording": "9_yweweler_11.wav",
+      "gold": 9,
+      "exposure": [
+        13,
+        21
+      ],
+      "bytes": 9008,
+      "sha256": "8d521b9fab4f3cc7c07b911724194f52f1fcf677c32253ee807a018d5f9f4aa4",
+      "audio_rms": 0.03775,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        17.575,
+        65.441,
+        17.339,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 7,
+      "mid_visible": true,
+      "ink": 7,
+      "ink_visible": true
+    },
+    {
+      "row": 1665,
+      "recording": "9_george_13.wav",
+      "gold": 9,
+      "exposure": [
+        13,
+        16
+      ],
+      "bytes": 9863,
+      "sha256": "c0687247fdac9738c1ea34dafcd44b1bb72dbaefc2d91c1b9098f8f90d431194",
+      "audio_rms": 0.05382,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        13.902,
+        54.025,
+        0.0,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 5,
+      "ink_visible": true,
+      "mid": 5,
+      "mid_visible": true
+    },
+    {
+      "row": 1676,
+      "recording": "9_jackson_15.wav",
+      "gold": 9,
+      "exposure": [
+        18,
+        18
+      ],
+      "bytes": 10468,
+      "sha256": "a37939da120ea4b765fe095afad2472c0819aa607258a30dac80c6058d187064",
+      "audio_rms": 0.06739,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        73.398,
+        73.321,
+        0.0
+      ],
+      "selected": 24,
+      "mid": 9,
+      "mid_visible": true,
+      "ink": 9,
+      "ink_visible": true
+    },
+    {
+      "row": 1686,
+      "recording": "9_lucas_17.wav",
+      "gold": 9,
+      "exposure": [
+        13,
+        25
+      ],
+      "bytes": 9806,
+      "sha256": "2d2c67a19333ca418271e655fe22f657b581c31f927153c74d5f2735ad7f6844",
+      "audio_rms": 0.03875,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        0.0,
+        17.205,
+        65.761,
+        65.761,
+        0.0
+      ],
+      "selected": 24,
+      "ink": 9,
+      "ink_visible": true,
+      "mid": 9,
+      "mid_visible": true
+    },
+    {
+      "row": 1696,
+      "recording": "9_nicolas_19.wav",
+      "gold": 9,
+      "exposure": [
+        2,
+        26
+      ],
+      "bytes": 10224,
+      "sha256": "396a885def1b16e42b611b8e2841e25c99163e04ccb7aa7a60288fbd6c9c1bfa",
+      "audio_rms": 0.05486,
+      "candidates": [
+        5,
+        14,
+        24,
+        33,
+        42
+      ],
+      "scores": [
+        57.966,
+        58.07,
+        58.07,
+        0.0,
+        0.0
+      ],
+      "selected": 14,
+      "mid": 5,
+      "mid_visible": true,
+      "ink": 5,
+      "ink_visible": true
+    }
+  ],
+  "note": "100 synthetic slide videos, same UCI images as recheck. Single-frame VLM. Audio stream decoded, not sent to VLM. No independent corpus claim."
+}

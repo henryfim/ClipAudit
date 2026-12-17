@@ -1,0 +1,10 @@
+# Tested on 64-bit CPython 3.12 (no model weights required)
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+threadpoolctl==3.8.0
+Pillow==11.3.0
+requests>=2.32.4,<3
+av==15.1.0
+pytest>=8.3,<10
+

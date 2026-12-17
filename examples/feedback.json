@@ -1,0 +1,30 @@
+{
+  "signature": "2fb471404460f1857492890578b2203e0d6d2443651db17c45b5e647d6400bb3",
+  "folds": [
+    {
+      "fold": 1,
+      "reviewed": 1,
+      "changed": 1,
+      "before": 0.8494292371656978,
+      "after": 0.8456934142564319,
+      "delta": -0.0037358229092659956
+    },
+    {
+      "fold": 2,
+      "reviewed": 0,
+      "changed": 0,
+      "before": 0.7217126719011704,
+      "after": 0.7217126719011704,
+      "delta": 0.0
+    },
+    {
+      "fold": 3,
+      "reviewed": 0,
+      "changed": 0,
+      "before": 0.8123688087607446,
+      "after": 0.8123688087607446,
+      "delta": 0.0
+    }
+  ],
+  "note": "Both branches are deduplicated and reweighted. Only exported labels change. Equal scores are valid."
+}

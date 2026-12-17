@@ -1,0 +1,306 @@
+{
+  "inputs": "generated metadata, no media I/O",
+  "startup_seconds": 8.672,
+  "spark": "3.5.7",
+  "java": "17.0.19",
+  "os": "Windows",
+  "master": "local[4]",
+  "shuffle_partitions": 128,
+  "memory_limit": "5g JVM heap",
+  "adaptive": false,
+  "capacity_planning": {
+    "assumed_decimal_pb": 1,
+    "mean_decimal_mb": 8,
+    "bytes_per_row": 512,
+    "descriptor_rows": 125000000,
+    "descriptor_bytes": 64000000000,
+    "minimum_descriptor_parts": 239,
+    "target_mib": 256,
+    "measured": false
+  },
+  "timing": "SQL construction through collect, after a 100000-row warmup; RSS is JVM working set, sampled every 200ms",
+  "runs": [
+    {
+      "input_rows": 1000000,
+      "unique_ids": 900000,
+      "repeats": 100000,
+      "missing_rows": 39739,
+      "usable_sources": 867977,
+      "elapsed_seconds": 14.547,
+      "rows_per_s": 68743,
+      "peak_jvm_rss_mib": 834.6,
+      "source_partitions": 32,
+      "shuffle_exchanges": 3,
+      "by_tag": [
+        {
+          "tag": 0,
+          "input_rows": 600014,
+          "unique_ids": 540029,
+          "repeats": 59985,
+          "missing_rows": 23711,
+          "usable_sources": 520949
+        },
+        {
+          "tag": 1,
+          "input_rows": 44446,
+          "unique_ids": 39951,
+          "repeats": 4495,
+          "missing_rows": 1777,
+          "usable_sources": 38540
+        },
+        {
+          "tag": 2,
+          "input_rows": 44516,
+          "unique_ids": 40082,
+          "repeats": 4434,
+          "missing_rows": 1763,
+          "usable_sources": 38657
+        },
+        {
+          "tag": 3,
+          "input_rows": 44442,
+          "unique_ids": 40002,
+          "repeats": 4440,
+          "missing_rows": 1743,
+          "usable_sources": 38589
+        },
+        {
+          "tag": 4,
+          "input_rows": 44719,
+          "unique_ids": 40118,
+          "repeats": 4601,
+          "missing_rows": 1857,
+          "usable_sources": 38613
+        },
+        {
+          "tag": 5,
+          "input_rows": 44225,
+          "unique_ids": 39986,
+          "repeats": 4239,
+          "missing_rows": 1784,
+          "usable_sources": 38527
+        },
+        {
+          "tag": 6,
+          "input_rows": 44493,
+          "unique_ids": 39987,
+          "repeats": 4506,
+          "missing_rows": 1823,
+          "usable_sources": 38488
+        },
+        {
+          "tag": 7,
+          "input_rows": 44373,
+          "unique_ids": 39914,
+          "repeats": 4459,
+          "missing_rows": 1730,
+          "usable_sources": 38542
+        },
+        {
+          "tag": 8,
+          "input_rows": 44453,
+          "unique_ids": 40070,
+          "repeats": 4383,
+          "missing_rows": 1800,
+          "usable_sources": 38619
+        },
+        {
+          "tag": 9,
+          "input_rows": 44319,
+          "unique_ids": 39861,
+          "repeats": 4458,
+          "missing_rows": 1751,
+          "usable_sources": 38453
+        }
+      ]
+    },
+    {
+      "input_rows": 10000000,
+      "unique_ids": 9000000,
+      "repeats": 1000000,
+      "missing_rows": 400275,
+      "usable_sources": 8678247,
+      "elapsed_seconds": 17.438,
+      "rows_per_s": 573460,
+      "peak_jvm_rss_mib": 1160.3,
+      "source_partitions": 32,
+      "shuffle_exchanges": 3,
+      "by_tag": [
+        {
+          "tag": 0,
+          "input_rows": 5998082,
+          "unique_ids": 5398128,
+          "repeats": 599954,
+          "missing_rows": 239777,
+          "usable_sources": 5205412
+        },
+        {
+          "tag": 1,
+          "input_rows": 444782,
+          "unique_ids": 400163,
+          "repeats": 44619,
+          "missing_rows": 17758,
+          "usable_sources": 385945
+        },
+        {
+          "tag": 2,
+          "input_rows": 444004,
+          "unique_ids": 399989,
+          "repeats": 44015,
+          "missing_rows": 17989,
+          "usable_sources": 385386
+        },
+        {
+          "tag": 3,
+          "input_rows": 444899,
+          "unique_ids": 400562,
+          "repeats": 44337,
+          "missing_rows": 17750,
+          "usable_sources": 386320
+        },
+        {
+          "tag": 4,
+          "input_rows": 444886,
+          "unique_ids": 400158,
+          "repeats": 44728,
+          "missing_rows": 17895,
+          "usable_sources": 385802
+        },
+        {
+          "tag": 5,
+          "input_rows": 444890,
+          "unique_ids": 400612,
+          "repeats": 44278,
+          "missing_rows": 17921,
+          "usable_sources": 386216
+        },
+        {
+          "tag": 6,
+          "input_rows": 443993,
+          "unique_ids": 399556,
+          "repeats": 44437,
+          "missing_rows": 17921,
+          "usable_sources": 385111
+        },
+        {
+          "tag": 7,
+          "input_rows": 444197,
+          "unique_ids": 399933,
+          "repeats": 44264,
+          "missing_rows": 17716,
+          "usable_sources": 385704
+        },
+        {
+          "tag": 8,
+          "input_rows": 445783,
+          "unique_ids": 401036,
+          "repeats": 44747,
+          "missing_rows": 17856,
+          "usable_sources": 386652
+        },
+        {
+          "tag": 9,
+          "input_rows": 444484,
+          "unique_ids": 399863,
+          "repeats": 44621,
+          "missing_rows": 17692,
+          "usable_sources": 385699
+        }
+      ]
+    },
+    {
+      "input_rows": 100000000,
+      "unique_ids": 90000000,
+      "repeats": 10000000,
+      "missing_rows": 3998608,
+      "usable_sources": 86785672,
+      "elapsed_seconds": 57.61,
+      "rows_per_s": 1735810,
+      "peak_jvm_rss_mib": 3856.6,
+      "source_partitions": 32,
+      "shuffle_exchanges": 3,
+      "by_tag": [
+        {
+          "tag": 0,
+          "input_rows": 59990577,
+          "unique_ids": 53991889,
+          "repeats": 5998688,
+          "missing_rows": 2399510,
+          "usable_sources": 52062852
+        },
+        {
+          "tag": 1,
+          "input_rows": 4447084,
+          "unique_ids": 4002053,
+          "repeats": 445031,
+          "missing_rows": 177910,
+          "usable_sources": 3859184
+        },
+        {
+          "tag": 2,
+          "input_rows": 4445045,
+          "unique_ids": 4000226,
+          "repeats": 444819,
+          "missing_rows": 178300,
+          "usable_sources": 3856799
+        },
+        {
+          "tag": 3,
+          "input_rows": 4444733,
+          "unique_ids": 3999900,
+          "repeats": 444833,
+          "missing_rows": 177446,
+          "usable_sources": 3857317
+        },
+        {
+          "tag": 4,
+          "input_rows": 4447887,
+          "unique_ids": 4002233,
+          "repeats": 445654,
+          "missing_rows": 178221,
+          "usable_sources": 3858969
+        },
+        {
+          "tag": 5,
+          "input_rows": 4447250,
+          "unique_ids": 4003841,
+          "repeats": 443409,
+          "missing_rows": 177497,
+          "usable_sources": 3861238
+        },
+        {
+          "tag": 6,
+          "input_rows": 4445628,
+          "unique_ids": 4000829,
+          "repeats": 444799,
+          "missing_rows": 177518,
+          "usable_sources": 3858065
+        },
+        {
+          "tag": 7,
+          "input_rows": 4447622,
+          "unique_ids": 4002220,
+          "repeats": 445402,
+          "missing_rows": 177204,
+          "usable_sources": 3859813
+        },
+        {
+          "tag": 8,
+          "input_rows": 4443039,
+          "unique_ids": 3999014,
+          "repeats": 444025,
+          "missing_rows": 177589,
+          "usable_sources": 3856330
+        },
+        {
+          "tag": 9,
+          "input_rows": 4441135,
+          "unique_ids": 3997795,
+          "repeats": 443340,
+          "missing_rows": 177413,
+          "usable_sources": 3855105
+        }
+      ]
+    }
+  ]
+}

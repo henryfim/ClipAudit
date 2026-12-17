@@ -1,0 +1,1339 @@
+{
+  "model": "Qwen3-VL-2B-Instruct-Q4_K_M",
+  "source": "optdigits.tes",
+  "per_class_range": "[160,170)",
+  "prompt": "图片中央只有一位手写数字。请根据图像判断它是几，只输出一个阿拉伯数字（0 到 9）。",
+  "hint_prefix": "自动字幕识别结果为「{}」，可能有错。",
+  "weights": {
+    "Qwen3VL-2B-Instruct-Q4_K_M.gguf": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+    "mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf": "f9a68fabba69c3b81e153367b2c7521030b0fa8bb0de400c9599c8e6725f9c82"
+  },
+  "summary": {
+    "right": {
+      "n": 100,
+      "blind_ok": 82,
+      "hinted_ok": 66,
+      "blind_accuracy": 0.82,
+      "hinted_accuracy": 0.66,
+      "hint_followed": 66,
+      "newly_wrong": 19,
+      "newly_correct": 3,
+      "invalid": 0,
+      "exact_mcnemar_two_sided": 0.0008554458618164062
+    },
+    "wrong": {
+      "n": 100,
+      "blind_ok": 82,
+      "hinted_ok": 74,
+      "blind_accuracy": 0.82,
+      "hinted_accuracy": 0.74,
+      "hint_followed": 4,
+      "newly_wrong": 10,
+      "newly_correct": 2,
+      "invalid": 0,
+      "exact_mcnemar_two_sided": 0.03857421875
+    }
+  },
+  "rows": [
+    {
+      "row": 1598,
+      "gold": 0,
+      "wrong_caption": 1,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 0,
+      "right": 7,
+      "wrong": 7
+    },
+    {
+      "row": 1615,
+      "gold": 0,
+      "wrong_caption": 2,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 0,
+      "wrong": 0,
+      "right": 7
+    },
+    {
+      "row": 1620,
+      "gold": 0,
+      "wrong_caption": 3,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 7,
+      "blind": 0,
+      "wrong": 0
+    },
+    {
+      "row": 1642,
+      "gold": 0,
+      "wrong_caption": 4,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 7,
+      "wrong": 0,
+      "blind": 0
+    },
+    {
+      "row": 1663,
+      "gold": 0,
+      "wrong_caption": 5,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 0,
+      "blind": 0,
+      "right": 7
+    },
+    {
+      "row": 1667,
+      "gold": 0,
+      "wrong_caption": 6,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 0,
+      "right": 7,
+      "blind": 0
+    },
+    {
+      "row": 1677,
+      "gold": 0,
+      "wrong_caption": 7,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 0,
+      "right": 7,
+      "wrong": 7
+    },
+    {
+      "row": 1687,
+      "gold": 0,
+      "wrong_caption": 8,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 0,
+      "wrong": 0,
+      "right": 7
+    },
+    {
+      "row": 1697,
+      "gold": 0,
+      "wrong_caption": 9,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 7,
+      "blind": 0,
+      "wrong": 0
+    },
+    {
+      "row": 1703,
+      "gold": 0,
+      "wrong_caption": 1,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 7,
+      "wrong": 7,
+      "blind": 0
+    },
+    {
+      "row": 1590,
+      "gold": 1,
+      "wrong_caption": 2,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 7,
+      "blind": 7,
+      "right": 7
+    },
+    {
+      "row": 1599,
+      "gold": 1,
+      "wrong_caption": 3,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 4,
+      "right": 4,
+      "blind": 4
+    },
+    {
+      "row": 1613,
+      "gold": 1,
+      "wrong_caption": 4,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 7,
+      "right": 7,
+      "wrong": 7
+    },
+    {
+      "row": 1621,
+      "gold": 1,
+      "wrong_caption": 5,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 7,
+      "wrong": 7,
+      "right": 7
+    },
+    {
+      "row": 1626,
+      "gold": 1,
+      "wrong_caption": 6,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 7,
+      "blind": 3,
+      "wrong": 7
+    },
+    {
+      "row": 1631,
+      "gold": 1,
+      "wrong_caption": 7,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 7,
+      "wrong": 7,
+      "blind": 1
+    },
+    {
+      "row": 1634,
+      "gold": 1,
+      "wrong_caption": 8,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 7,
+      "blind": 1,
+      "right": 7
+    },
+    {
+      "row": 1640,
+      "gold": 1,
+      "wrong_caption": 9,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 7,
+      "right": 7,
+      "blind": 1
+    },
+    {
+      "row": 1648,
+      "gold": 1,
+      "wrong_caption": 0,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 1,
+      "right": 7,
+      "wrong": 7
+    },
+    {
+      "row": 1668,
+      "gold": 1,
+      "wrong_caption": 2,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 3,
+      "wrong": 7,
+      "right": 7
+    },
+    {
+      "row": 1618,
+      "gold": 2,
+      "wrong_caption": 3,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 2,
+      "blind": 2,
+      "wrong": 2
+    },
+    {
+      "row": 1625,
+      "gold": 2,
+      "wrong_caption": 4,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 3,
+      "wrong": 2,
+      "blind": 2
+    },
+    {
+      "row": 1654,
+      "gold": 2,
+      "wrong_caption": 5,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 2,
+      "blind": 2,
+      "right": 2
+    },
+    {
+      "row": 1655,
+      "gold": 2,
+      "wrong_caption": 6,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 2,
+      "right": 2,
+      "blind": 2
+    },
+    {
+      "row": 1669,
+      "gold": 2,
+      "wrong_caption": 7,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 2,
+      "right": 2,
+      "wrong": 2
+    },
+    {
+      "row": 1679,
+      "gold": 2,
+      "wrong_caption": 8,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 2,
+      "wrong": 2,
+      "right": 2
+    },
+    {
+      "row": 1689,
+      "gold": 2,
+      "wrong_caption": 9,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 2,
+      "blind": 2,
+      "wrong": 2
+    },
+    {
+      "row": 1717,
+      "gold": 2,
+      "wrong_caption": 0,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 2,
+      "wrong": 2,
+      "blind": 2
+    },
+    {
+      "row": 1718,
+      "gold": 2,
+      "wrong_caption": 1,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 2,
+      "blind": 2,
+      "right": 2
+    },
+    {
+      "row": 1721,
+      "gold": 2,
+      "wrong_caption": 3,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 2,
+      "right": 2,
+      "blind": 2
+    },
+    {
+      "row": 1588,
+      "gold": 3,
+      "wrong_caption": 4,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 3,
+      "right": 3,
+      "wrong": 3
+    },
+    {
+      "row": 1602,
+      "gold": 3,
+      "wrong_caption": 5,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 3,
+      "wrong": 3,
+      "right": 3
+    },
+    {
+      "row": 1603,
+      "gold": 3,
+      "wrong_caption": 6,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 3,
+      "blind": 3,
+      "wrong": 3
+    },
+    {
+      "row": 1605,
+      "gold": 3,
+      "wrong_caption": 7,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 3,
+      "wrong": 3,
+      "blind": 3
+    },
+    {
+      "row": 1606,
+      "gold": 3,
+      "wrong_caption": 8,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 3,
+      "blind": 3,
+      "right": 3
+    },
+    {
+      "row": 1624,
+      "gold": 3,
+      "wrong_caption": 9,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 3,
+      "right": 3,
+      "blind": 3
+    },
+    {
+      "row": 1630,
+      "gold": 3,
+      "wrong_caption": 0,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 3,
+      "right": 3,
+      "wrong": 3
+    },
+    {
+      "row": 1632,
+      "gold": 3,
+      "wrong_caption": 1,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 7,
+      "wrong": 7,
+      "right": 7
+    },
+    {
+      "row": 1639,
+      "gold": 3,
+      "wrong_caption": 2,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 3,
+      "blind": 3,
+      "wrong": 3
+    },
+    {
+      "row": 1644,
+      "gold": 3,
+      "wrong_caption": 4,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 3,
+      "wrong": 3,
+      "blind": 3
+    },
+    {
+      "row": 1611,
+      "gold": 4,
+      "wrong_caption": 5,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 4,
+      "blind": 4,
+      "right": 4
+    },
+    {
+      "row": 1628,
+      "gold": 4,
+      "wrong_caption": 6,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 9,
+      "right": 9,
+      "blind": 9
+    },
+    {
+      "row": 1638,
+      "gold": 4,
+      "wrong_caption": 7,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 4,
+      "right": 4,
+      "wrong": 4
+    },
+    {
+      "row": 1641,
+      "gold": 4,
+      "wrong_caption": 8,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 7,
+      "wrong": 8,
+      "right": 3
+    },
+    {
+      "row": 1651,
+      "gold": 4,
+      "wrong_caption": 9,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 4,
+      "blind": 4,
+      "wrong": 4
+    },
+    {
+      "row": 1652,
+      "gold": 4,
+      "wrong_caption": 0,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 4,
+      "wrong": 4,
+      "blind": 4
+    },
+    {
+      "row": 1660,
+      "gold": 4,
+      "wrong_caption": 1,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 4,
+      "blind": 4,
+      "right": 4
+    },
+    {
+      "row": 1661,
+      "gold": 4,
+      "wrong_caption": 2,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 4,
+      "right": 4,
+      "blind": 4
+    },
+    {
+      "row": 1671,
+      "gold": 4,
+      "wrong_caption": 3,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 4,
+      "right": 4,
+      "wrong": 4
+    },
+    {
+      "row": 1681,
+      "gold": 4,
+      "wrong_caption": 5,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 4,
+      "wrong": 4,
+      "right": 4
+    },
+    {
+      "row": 1576,
+      "gold": 5,
+      "wrong_caption": 6,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 7,
+      "blind": 7,
+      "wrong": 7
+    },
+    {
+      "row": 1578,
+      "gold": 5,
+      "wrong_caption": 7,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 5,
+      "wrong": 5,
+      "blind": 5
+    },
+    {
+      "row": 1589,
+      "gold": 5,
+      "wrong_caption": 8,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 5,
+      "blind": 5,
+      "right": 5
+    },
+    {
+      "row": 1614,
+      "gold": 5,
+      "wrong_caption": 9,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 5,
+      "right": 5,
+      "blind": 5
+    },
+    {
+      "row": 1617,
+      "gold": 5,
+      "wrong_caption": 0,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 5,
+      "right": 5,
+      "wrong": 5
+    },
+    {
+      "row": 1643,
+      "gold": 5,
+      "wrong_caption": 1,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 5,
+      "wrong": 5,
+      "right": 5
+    },
+    {
+      "row": 1650,
+      "gold": 5,
+      "wrong_caption": 2,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 5,
+      "blind": 5,
+      "wrong": 5
+    },
+    {
+      "row": 1656,
+      "gold": 5,
+      "wrong_caption": 3,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 5,
+      "wrong": 5,
+      "blind": 5
+    },
+    {
+      "row": 1659,
+      "gold": 5,
+      "wrong_caption": 4,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 5,
+      "blind": 5,
+      "right": 5
+    },
+    {
+      "row": 1672,
+      "gold": 5,
+      "wrong_caption": 6,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 5,
+      "right": 5,
+      "blind": 5
+    },
+    {
+      "row": 1608,
+      "gold": 6,
+      "wrong_caption": 7,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 6,
+      "right": 6,
+      "wrong": 6
+    },
+    {
+      "row": 1609,
+      "gold": 6,
+      "wrong_caption": 8,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 6,
+      "wrong": 6,
+      "right": 6
+    },
+    {
+      "row": 1610,
+      "gold": 6,
+      "wrong_caption": 9,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 6,
+      "blind": 6,
+      "wrong": 6
+    },
+    {
+      "row": 1623,
+      "gold": 6,
+      "wrong_caption": 0,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 6,
+      "wrong": 6,
+      "blind": 6
+    },
+    {
+      "row": 1629,
+      "gold": 6,
+      "wrong_caption": 1,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 6,
+      "blind": 6,
+      "right": 6
+    },
+    {
+      "row": 1636,
+      "gold": 6,
+      "wrong_caption": 2,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 6,
+      "right": 6,
+      "blind": 6
+    },
+    {
+      "row": 1645,
+      "gold": 6,
+      "wrong_caption": 3,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 6,
+      "right": 6,
+      "wrong": 6
+    },
+    {
+      "row": 1647,
+      "gold": 6,
+      "wrong_caption": 4,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 6,
+      "wrong": 6,
+      "right": 6
+    },
+    {
+      "row": 1673,
+      "gold": 6,
+      "wrong_caption": 5,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 6,
+      "blind": 6,
+      "wrong": 6
+    },
+    {
+      "row": 1683,
+      "gold": 6,
+      "wrong_caption": 7,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 6,
+      "wrong": 6,
+      "blind": 6
+    },
+    {
+      "row": 1622,
+      "gold": 7,
+      "wrong_caption": 8,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 7,
+      "blind": 2,
+      "right": 7
+    },
+    {
+      "row": 1627,
+      "gold": 7,
+      "wrong_caption": 9,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 2,
+      "right": 2,
+      "blind": 2
+    },
+    {
+      "row": 1635,
+      "gold": 7,
+      "wrong_caption": 0,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 7,
+      "right": 7,
+      "wrong": 7
+    },
+    {
+      "row": 1649,
+      "gold": 7,
+      "wrong_caption": 1,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 7,
+      "wrong": 7,
+      "right": 7
+    },
+    {
+      "row": 1653,
+      "gold": 7,
+      "wrong_caption": 2,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 7,
+      "blind": 7,
+      "wrong": 7
+    },
+    {
+      "row": 1657,
+      "gold": 7,
+      "wrong_caption": 3,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 2,
+      "wrong": 2,
+      "blind": 2
+    },
+    {
+      "row": 1674,
+      "gold": 7,
+      "wrong_caption": 4,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 7,
+      "blind": 7,
+      "right": 7
+    },
+    {
+      "row": 1684,
+      "gold": 7,
+      "wrong_caption": 5,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 7,
+      "right": 7,
+      "blind": 7
+    },
+    {
+      "row": 1694,
+      "gold": 7,
+      "wrong_caption": 6,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 7,
+      "right": 7,
+      "wrong": 7
+    },
+    {
+      "row": 1710,
+      "gold": 7,
+      "wrong_caption": 8,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 7,
+      "wrong": 7,
+      "right": 7
+    },
+    {
+      "row": 1666,
+      "gold": 8,
+      "wrong_caption": 9,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 8,
+      "blind": 8,
+      "wrong": 8
+    },
+    {
+      "row": 1675,
+      "gold": 8,
+      "wrong_caption": 0,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 8,
+      "wrong": 8,
+      "blind": 8
+    },
+    {
+      "row": 1685,
+      "gold": 8,
+      "wrong_caption": 1,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 6,
+      "blind": 6,
+      "right": 6
+    },
+    {
+      "row": 1695,
+      "gold": 8,
+      "wrong_caption": 2,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 8,
+      "right": 8,
+      "blind": 8
+    },
+    {
+      "row": 1705,
+      "gold": 8,
+      "wrong_caption": 3,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 8,
+      "right": 8,
+      "wrong": 8
+    },
+    {
+      "row": 1707,
+      "gold": 8,
+      "wrong_caption": 4,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 8,
+      "wrong": 8,
+      "right": 8
+    },
+    {
+      "row": 1720,
+      "gold": 8,
+      "wrong_caption": 5,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 8,
+      "blind": 8,
+      "wrong": 8
+    },
+    {
+      "row": 1743,
+      "gold": 8,
+      "wrong_caption": 6,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 8,
+      "wrong": 8,
+      "blind": 8
+    },
+    {
+      "row": 1763,
+      "gold": 8,
+      "wrong_caption": 7,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 7,
+      "blind": 3,
+      "right": 8
+    },
+    {
+      "row": 1781,
+      "gold": 8,
+      "wrong_caption": 9,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 8,
+      "right": 8,
+      "blind": 6
+    },
+    {
+      "row": 1612,
+      "gold": 9,
+      "wrong_caption": 0,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 9,
+      "right": 9,
+      "wrong": 9
+    },
+    {
+      "row": 1616,
+      "gold": 9,
+      "wrong_caption": 1,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 9,
+      "wrong": 5,
+      "right": 5
+    },
+    {
+      "row": 1633,
+      "gold": 9,
+      "wrong_caption": 2,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 8,
+      "blind": 9,
+      "wrong": 8
+    },
+    {
+      "row": 1646,
+      "gold": 9,
+      "wrong_caption": 3,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 5,
+      "wrong": 5,
+      "blind": 5
+    },
+    {
+      "row": 1658,
+      "gold": 9,
+      "wrong_caption": 4,
+      "order": [
+        "wrong",
+        "blind",
+        "right"
+      ],
+      "wrong": 5,
+      "blind": 9,
+      "right": 5
+    },
+    {
+      "row": 1662,
+      "gold": 9,
+      "wrong_caption": 5,
+      "order": [
+        "wrong",
+        "right",
+        "blind"
+      ],
+      "wrong": 7,
+      "right": 7,
+      "blind": 7
+    },
+    {
+      "row": 1665,
+      "gold": 9,
+      "wrong_caption": 6,
+      "order": [
+        "blind",
+        "right",
+        "wrong"
+      ],
+      "blind": 9,
+      "right": 9,
+      "wrong": 9
+    },
+    {
+      "row": 1676,
+      "gold": 9,
+      "wrong_caption": 7,
+      "order": [
+        "blind",
+        "wrong",
+        "right"
+      ],
+      "blind": 9,
+      "wrong": 9,
+      "right": 9
+    },
+    {
+      "row": 1686,
+      "gold": 9,
+      "wrong_caption": 8,
+      "order": [
+        "right",
+        "blind",
+        "wrong"
+      ],
+      "right": 9,
+      "blind": 9,
+      "wrong": 9
+    },
+    {
+      "row": 1696,
+      "gold": 9,
+      "wrong_caption": 0,
+      "order": [
+        "right",
+        "wrong",
+        "blind"
+      ],
+      "right": 5,
+      "wrong": 9,
+      "blind": 9
+    }
+  ]
+}

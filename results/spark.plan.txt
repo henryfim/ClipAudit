@@ -1,0 +1,10 @@
+*(4) Sort [tag#183L ASC NULLS FIRST], true, 0
++- Exchange rangepartitioning(tag#183L ASC NULLS FIRST, 128), ENSURE_REQUIREMENTS, [plan_id=254]
+   +- *(3) HashAggregate(keys=[_groupingexpression#209L], functions=[sum(copies#191L), count(1), sum((copies#191L - 1)), sum(missing_rows#193L), sum((1 - all_bad#192))], output=[tag#183L, input_rows#184L, unique_ids#185L, repeats#186L, missing_rows#187L, usable_sources#188L])
+      +- Exchange hashpartitioning(_groupingexpression#209L, 128), ENSURE_REQUIREMENTS, [plan_id=250]
+         +- *(2) HashAggregate(keys=[_groupingexpression#209L], functions=[partial_sum(copies#191L), partial_count(1), partial_sum((copies#191L - 1)), partial_sum(missing_rows#193L), partial_sum((1 - all_bad#192))], output=[_groupingexpression#209L, sum#215L, count#216L, sum#217L, sum#218L, sum#219L])
+            +- *(2) HashAggregate(keys=[cid#189L], functions=[count(1), min(bad#190), sum(bad#190)], output=[copies#191L, all_bad#192, missing_rows#193L, _groupingexpression#209L])
+               +- Exchange hashpartitioning(cid#189L, 128), ENSURE_REQUIREMENTS, [plan_id=245]
+                  +- *(1) HashAggregate(keys=[cid#189L], functions=[partial_count(1), partial_min(bad#190), partial_sum(bad#190)], output=[cid#189L, count#223L, min#224, sum#225L])
+                     +- *(1) Project [(((id#194L div 10) * 9) + least(pmod(id#194L, 10), 8)) AS cid#189L, CASE WHEN (pmod(xxhash64(id#194L, 42, 42), 100) < 4) THEN 1 ELSE 0 END AS bad#190]
+                        +- *(1) Range (0, 100000000, step=1, splits=32)
